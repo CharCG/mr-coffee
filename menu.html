@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Mr. Coffee</title>
+    <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="nav-logo"><a href=""><img src="assets/images/logo.png" alt="">Mr. Coffee</a></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="" class="nav-active">Menu</a></li>
+                <li><a href="reward.html">Rewards</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="order.html" class="btn-orderNow">Order Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="section" id="menu">
+            <div class="section-container">
+                <h2 class="section-title">Explore Our Menu</h2>
+                <p class="section-subtitle">Discover our handcrafted coffees, refreshing drinks, and delicious treats—customizable and ready to order in just one tap.</p>
+
+                <div class="filter-bar">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="espresso">Espresso</button>
+                    <button class="filter-btn" data-filter="brewed">Brewed</button>
+                    <button class="filter-btn" data-filter="frappe">Frappe</button>
+                    <button class="filter-btn" data-filter="pastry">Pastries</button>
+                </div>
+
+                <div class="product-container">
+                    <div class="product-card" data-category="espresso">
+                        <div class="product-image"><img src="assets/images/americano.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Americano</h3>
+                            <p>A bold, smooth coffee made by diluting rich espresso with hot water for a balanced strength.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$4.99</span>
+                                <button class="btn-order" onclick="location.href='order.html'">Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="espresso">
+                        <div class="product-image"><img src="assets/images/cappuccino.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Cappuccino</h3>
+                            <p>A classic blend of bold espresso, steamed milk, and thick foam for a rich, airy coffee experience.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$4.99</span>
+                                <button class="btn-order" onclick="location.href='order.html'">Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="espresso">
+                        <div class="product-image"><img src="assets/images/espresso.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Espresso</h3>
+                            <p>A concentrated shot of pure coffee with intense flavor and a layer of smooth, golden crema.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$4.99</span>
+                                <button class="btn-order" onclick="location.href='order.html'">Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="espresso">
+                        <div class="product-image"><img src="assets/images/latte.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Latte</h3>
+                            <p>A mellow coffee made with rich espresso and creamy steamed milk, topped with light foam.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$4.99</span>
+                                <button class="btn-order" onclick="location.href='order.html'">Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="espresso">
+                        <div class="product-image"><img src="assets/images/flat-white.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Flat White</h3>
+                            <p>A smooth blend of espresso steamed milk with minimal foam for a bold, creamy finish.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$4.99</span>
+                                <button class="btn-order" onclick="location.href='order.html'">Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="brewed">
+                        <div class="product-image"><img src="assets/images/blonde-sunsera.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Blonde Roast - Sunsera</h3>
+                            <p>A light roast with citrus notes and a mellow, smooth finish.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$3.99</span>
+                                <button class="btn-order" onclick="location.href='order.html'">Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-category="brewed">
+                        <div class="product-image"><img src="assets/images/medium-pike-place.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Medium Roast - Pike Place® Roast</h3>
+                            <p>A balanced coffee with cocoa notes and a clean, smooth body.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$3.99</span>
+                                <button class="btn-order" onclick="location.href='order.html'">Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-category="brewed">
+                        <div class="product-image"><img src="assets/images/dark-sumatra.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Dark Roast - Sumatra</h3>
+                            <p>A bold, earthy roast with herbal tones and a rich, full body.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$3.99</span>
+                                <button class="btn-order" onclick="location.href='order.html'">Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-category="brewed">
+                        <div class="product-image"><img src="assets/images/decaf-pike-place.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Decaf Roast - Pike Place® Roast</h3>
+                            <p>A smooth decaf with rich flavor and subtle chocolatey notes.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$3.99</span>
+                                <button class="btn-order" onclick="location.href='order.html'">Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="brewed">
+                        <div class="product-image"><img src="assets/images/caffe-misto.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Caffè Misto</h3>
+                            <p>A warm blend of brewed coffee and steamed milk with a creamy texture.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$3.99</span>
+                                <button class="btn-order" onclick="location.href='order.html'">Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="brewed">
+                        <div class="product-image"><img src="assets/images/cold-brew.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Cold Brew</h3>
+                            <p>A slow-steeped coffee with bold flavor and a naturally smooth finish.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$3.99</span>
+                                <button class="btn-order" onclick="location.href='order.html'">Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-category="frappe">
+                        <div class="product-image"><img src="assets/images/caramel-ribbon-crunch.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Caramel Ribbon Crunch</h3>
+                            <p>A sweet caramel blend with whipped cream and crunchy caramel topping.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$6.99</span>
+                                <button class="btn-order" onclick="location.href='order.html'">Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-category="frappe">
+                        <div class="product-image"><img src="assets/images/mocha-cookie-crumble.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Mocha Cookie Crumble</h3>
+                            <p>A chocolatey frappuccino with cookie crumbles and rich mocha flavor.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$6.99</span>
+                                <button class="btn-order" onclick="location.href='order.html'">Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-category="frappe">
+                        <div class="product-image"><img src="assets/images/coffee-frappuccino.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Coffee Frappuccino</h3>
+                            <p>A smooth, icy blend of coffee, milk, and light cream.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$6.99</span>
+                                <button class="btn-order" onclick="location.href='order.html'">Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-category="pastry">
+                        <div class="product-image"><img src="assets/images/butter-croissant.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Butter Croissant</h3>
+                            <p>A flaky, buttery pastry with a golden crust and soft, layered interior.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$1.99</span>
+                                <button class="btn-order" onclick="location.href='order.html'">Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-category="pastry">
+                        <div class="product-image"><img src="assets/images/chocolate-croissant.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Chocolate Croissant</h3>
+                            <p>A light, crisp pastry filled with rich, melted chocolate in every bite.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$1.99</span>
+                                <button class="btn-order" onclick="location.href='order.html'">Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-category="pastry">
+                        <div class="product-image"><img src="assets/images/blueberry-muffin.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Blueberry Muffin</h3>
+                            <p>A soft muffin packed with sweet blueberries and a golden, lightly crisp top.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$1.99</span>
+                                <button class="btn-order" onclick="location.href='order.html'">Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="pastry">
+                        <div class="product-image"><img src="assets/images/bagel.jpg" alt=""></div>
+                        <div class="product-info">
+                            <h3>Bagel</h3>
+                            <p>A chewy, golden-brown bread with a smooth crust and dense, satisfying texture.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$1.99</span>
+                                <button class="btn-order" onclick="location.href='order.html'">Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo"><a href=""><img src="assets/images/logo.png" alt=""></a></div>
+            <div class="footer-content">
+                <p>© 2025 Mr. Coffee. All Rights Reserved.</p>
+                <div class="footer-links">
+                    <a href="https://instagram.com/" target="_blank"><img src="assets/icons/instagram.svg" alt=""></a>
+                    <a href="https://titkok.com/" target="_blank"><img src="assets/icons/tiktok.svg" alt=""></a>
+                    <a href="https://x.com/" target="_blank"><img src="assets/icons/x.svg" alt=""></a>
+                    <a href="https://facebook.com/" target="_blank"><img src="assets/icons/facebook.svg" alt=""></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="js/menu.js"></script>
+</body>

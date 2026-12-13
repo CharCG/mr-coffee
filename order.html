@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rewards - Mr. Coffee</title>
+    <link rel="stylesheet" href="css/order.css">
+</head>
+<body>
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="nav-logo"><a href=""><img src="assets/images/logo.png" alt="">Mr. Coffee</a></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="reward.html">Rewards</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="" class="orderNow-btn nav-active">Order Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="section" id="order">
+            <div class="section-container">
+                <h2 class="section-title">Place Your Order</h2>
+                <p class="section-subtitle">Skip the wait and get your favorite brew, fresh and fast.</p>
+                <div class="order-form-container">
+                    <form action="" id="order-form">
+                        <div>
+                            <label for="name">Recipient's Name</label>
+                            <input type="text" id="name" name="name" placeholder="Enter Your Full Name">
+                            <div class="error-message" id="name-error"></div>
+                        </div>
+
+                        <div>
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="Enter Your Email Address">
+                            <div class="error-message" id="email-error"></div>
+                        </div>
+
+                        <div>
+                            <label for="address">Delivery Address</label>
+                            <textarea id="address" name="address" rows="4" placeholder="Enter Your Full Delivery Address"></textarea>
+                            <div class="error-message" id="address-error"></div>
+                        </div>
+
+                        <div>
+                            <label for="coffee">Select Coffee</label>
+                            <select name="coffee" id="coffee">
+                                <option value="">Select Your Coffee</option>
+                                <optgroup label="Espresso">
+                                    <option value="americano" data-price="4.99">Americano</option>
+                                    <option value="cappuccino" data-price="4.99">Cappuccino</option>
+                                    <option value="espresso" data-price="4.99">Espresso</option>
+                                    <option value="latte" data-price="4.99">Latte</option>
+                                    <option value="flatWhite" data-price="4.99">Flat White</option>
+                                </optgroup>
+                                
+                                <optgroup label="Brewed">
+                                    <option value="blondeSunsera" data-price="3.99">Blonde Roast - Sunsera</option>
+                                    <option value="mediumPikePlace" data-price="3.99">Medium Roast - Pike Place® Roast</option>
+                                    <option value="darkSumatra" data-price="3.99">Dark Roast - Sumatra</option>
+                                    <option value="decafPikePlace" data-price="3.99">Decaf Roast - Pike Place® Roast</option>
+                                    <option value="caffeMisto" data-price="3.99">Caffè Misto</option>
+                                    <option value="coldBrew" data-price="3.99">Cold Brew</option>
+                                </optgroup>
+                                
+                                <optgroup label="Frappe">
+                                    <option value="caramelRibbonCrunch" data-price="6.99">Caramel Ribbon Crunch</option>
+                                    <option value="mochaCookieCrumble" data-price="6.99">Mocha Cookie Crumble</option>
+                                    <option value="coffeeFrappuccino" data-price="6.99">Coffee Frappuccino</option>
+                                </optgroup>
+                                
+                                <optgroup label="Pastries">
+                                    <option value="butterCroissant" data-price="1.99">Butter Croissant</option>
+                                    <option value="chocolateCroissant" data-price="1.99">Chocolate Croissant</option>
+                                    <option value="blueberryMuffin" data-price="1.99">Blueberry Muffin</option>
+                                    <option value="bagel" data-price="1.99">Bagel</option>
+                                </optgroup>
+                            </select>
+                        </div>
+
+                        <div id="addons">
+                            <label>Add-Ons <span>(Optional)</span></label>
+                            <div class="addons-container">
+                                <div class="addon-item">
+                                    <input type="checkbox" id="addon1" name="addons" value="Extra Espresso Shot" data-price="1.00">
+                                    <label for="addon1">Extra Espresso Shot</label>
+                                </div>
+                                <div class="addon-item">
+                                    <input type="checkbox" id="addon2" name="addons" value="Vanilla Syrup" data-price="0.75">
+                                    <label for="addon2">Vanilla Syrup</label>
+                                </div>
+                                <div class="addon-item">
+                                    <input type="checkbox" id="addon3" name="addons" value="Whipped Cream" data-price="0.50">
+                                    <label for="addon3">Whipped Cream</label>
+                                </div>
+                            </div>
+                            <div class="error-message" id="addons-error"></div>
+                        </div>
+
+                        <div id="orderType">
+                            <label>Order Type</label>
+                            <div class="orderType-container">
+                                <div class="orderType-item">
+                                    <input type="radio" id="dineIn" name="orderType" value="dineIn">
+                                    <label for="dineIn">Dine In</label>
+                                </div>
+                                <div class="orderType-item">
+                                    <input type="radio" id="takeaway" name="orderType" value="takeaway">
+                                    <label for="takeaway">Takeaway</label>
+                                </div>
+                                <div class="orderType-item">
+                                    <input type="radio" id="delivery" name="orderType" value="delivery">
+                                    <label for="delivery">Delivery</label>
+                                </div>
+                            </div>
+                            <div class="error-message" id="orderType-error"></div>
+                        </div>
+
+                        <div>
+                            <label for="paymentMethod">Payment Method</label>
+                            <select id="paymentMethod" name="paymentMethod">
+                                <option value="">Select Payment Method</option>
+                                <option value="creditCard">Credit Card</option>
+                                <option value="paypal">PayPal</option>
+                                <option value="cod">Cash on Delivery</option>
+                            </select>
+                            <div class="error-message" id="paymentMethod-error"></div>
+                        </div>
+
+                        <div class="total-price">
+                            <h3>Total Price: <span>$0.00</span></h3>
+                        </div>
+
+                        <div>
+                            <button type="submit" class="submit-btn">Place Order</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo"><a href=""><img src="assets/images/logo.png" alt=""></a></div>
+            <div class="footer-content">
+                <p>© 2025 Mr. Coffee. All Rights Reserved.</p>
+                <div class="footer-links">
+                    <a href="https://instagram.com/" target="_blank"><img src="assets/icons/instagram.svg" alt=""></a>
+                    <a href="https://titkok.com/" target="_blank"><img src="assets/icons/tiktok.svg" alt=""></a>
+                    <a href="https://x.com/" target="_blank"><img src="assets/icons/x.svg" alt=""></a>
+                    <a href="https://facebook.com/" target="_blank"><img src="assets/icons/facebook.svg" alt=""></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/order.js"></script>
+</body>
